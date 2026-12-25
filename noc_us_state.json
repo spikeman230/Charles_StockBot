@@ -192,9 +192,9 @@
         "last_alert_hash": ""
     },
     "AAPL": {
-        "status": "NONE",
-        "entry": 0.0,
-        "trailing_stop": 0.0,
+        "status": "REAL_HOLD",
+        "entry": 296.35,
+        "trailing_stop": 332.7928771972656,
         "last_alert_hash": ""
     },
     "TSLA": {
